@@ -10,6 +10,8 @@
 
   <meta name="description" content="Liquid Flow PnL is a trading journal built to help traders track performance, manage trades and improve consistency.">
 
+  <link rel="icon" type="image/png" href="liquid-flow-logo.png">
+
   <style>
     :root {
       --bg: #080909;
@@ -56,6 +58,8 @@
         radial-gradient(circle at 85% 55%, rgba(24,201,130,.06), transparent 35%);
     }
 
+    /* HEADER */
+
     header {
       width: 100%;
       padding: 20px 7%;
@@ -73,31 +77,14 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 12px;
     }
 
-    .brand-logo {
-      width: 43px;
-      height: 43px;
-      border: 1px solid var(--gold);
-      border-radius: 12px;
-      display: grid;
-      place-items: center;
-      color: var(--gold);
-      font-weight: 800;
-      font-size: 16px;
-      letter-spacing: -1px;
-      box-shadow: 0 0 18px rgba(233,173,54,.1);
-    }
-
-    .brand-name {
-      font-size: 17px;
-      font-weight: 800;
-      letter-spacing: 1px;
-    }
-
-    .brand-name span {
-      color: var(--gold);
+    .brand-image {
+      width: 190px;
+      height: 48px;
+      object-fit: contain;
+      object-position: left center;
+      display: block;
     }
 
     nav {
@@ -113,7 +100,7 @@
     }
 
     nav a:hover {
-      color: var(--gold);
+      color: var(--green);
     }
 
     .version-badge {
@@ -124,6 +111,8 @@
       font-size: 11px;
       font-weight: 700;
     }
+
+    /* HERO */
 
     .hero {
       min-height: 650px;
@@ -138,20 +127,14 @@
       max-width: 850px;
     }
 
-    .hero-emblem {
-      width: 100px;
-      height: 100px;
-      border: 1px solid var(--gold);
-      border-radius: 28px;
-      margin: 0 auto 30px;
-      display: grid;
-      place-items: center;
-      color: var(--gold);
-      font-size: 35px;
-      font-weight: 900;
-      letter-spacing: -3px;
-      transform: rotate(-4deg);
-      box-shadow: 0 0 45px rgba(233,173,54,.12);
+    .hero-logo {
+      width: min(360px, 85%);
+      height: auto;
+      max-height: 130px;
+      object-fit: contain;
+      margin: 0 auto 35px;
+      display: block;
+      filter: drop-shadow(0 0 22px rgba(24,201,130,.12));
     }
 
     .eyebrow {
@@ -170,7 +153,7 @@
     }
 
     h1 span {
-      color: var(--gold);
+      color: var(--green);
     }
 
     .hero-description {
@@ -199,14 +182,14 @@
     }
 
     .button-primary {
-      color: #111;
-      background: linear-gradient(135deg, var(--gold-light), var(--gold));
-      box-shadow: 0 8px 30px rgba(233,173,54,.15);
+      color: #07130e;
+      background: linear-gradient(135deg, #52f0c3, #18c982);
+      box-shadow: 0 8px 30px rgba(24,201,130,.15);
     }
 
     .button-primary:hover {
       transform: translateY(-3px);
-      box-shadow: 0 12px 35px rgba(233,173,54,.25);
+      box-shadow: 0 12px 35px rgba(24,201,130,.25);
     }
 
     .button-secondary {
@@ -215,8 +198,8 @@
     }
 
     .button-secondary:hover {
-      border-color: var(--gold);
-      color: var(--gold);
+      border-color: var(--green);
+      color: var(--green);
     }
 
     .tagline {
@@ -226,6 +209,8 @@
       letter-spacing: 4px;
       font-weight: 700;
     }
+
+    /* SECTIONS */
 
     section.content-section {
       padding: 85px 7%;
@@ -251,6 +236,8 @@
       font-size: 14px;
     }
 
+    /* FEATURES */
+
     .features {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -269,12 +256,12 @@
 
     .feature-card:hover {
       transform: translateY(-5px);
-      border-color: var(--border);
+      border-color: rgba(24,201,130,.3);
     }
 
     .feature-icon {
       font-size: 25px;
-      color: var(--gold);
+      color: var(--green);
       margin-bottom: 20px;
     }
 
@@ -287,6 +274,8 @@
       color: var(--muted);
       font-size: 13px;
     }
+
+    /* RELEASE */
 
     .release-card,
     .about-card {
@@ -327,8 +316,10 @@
       margin-top: 25px;
     }
 
+    /* ABOUT */
+
     .about-card h3 {
-      color: var(--gold);
+      color: var(--green);
       margin-top: 12px;
     }
 
@@ -338,15 +329,26 @@
       margin-bottom: 22px;
     }
 
+    .about-logo {
+      width: min(250px, 75%);
+      height: auto;
+      max-height: 90px;
+      object-fit: contain;
+      margin: 0 auto 20px;
+      display: block;
+    }
+
     .instagram-link {
       display: inline-block;
       margin-top: 25px;
-      color: var(--gold-light);
+      color: #52f0c3;
       font-weight: 700;
       font-size: 14px;
-      border-bottom: 1px solid var(--gold);
+      border-bottom: 1px solid var(--green);
       padding-bottom: 4px;
     }
+
+    /* FOOTER */
 
     footer {
       padding: 35px 7%;
@@ -354,18 +356,17 @@
       text-align: center;
     }
 
-    .footer-brand {
-      font-size: 17px;
-      font-weight: 800;
-      letter-spacing: 2px;
-    }
-
-    .footer-brand span {
-      color: var(--gold);
+    .footer-logo {
+      width: 190px;
+      max-width: 80%;
+      height: auto;
+      max-height: 55px;
+      object-fit: contain;
+      margin: 0 auto 12px;
     }
 
     .footer-credit {
-      color: var(--gold);
+      color: var(--green);
       font-size: 11px;
       font-weight: 800;
       letter-spacing: 2px;
@@ -378,6 +379,8 @@
       margin-top: 8px;
     }
 
+    /* MOBILE */
+
     @media (max-width: 900px) {
       .features {
         grid-template-columns: repeat(2, 1fr);
@@ -386,11 +389,18 @@
 
     @media (max-width: 650px) {
       header {
-        padding: 15px 5%;
+        padding: 12px 5%;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .brand-image {
+        width: 155px;
+        height: 42px;
       }
 
       nav {
-        gap: 13px;
+        gap: 15px;
       }
 
       nav a {
@@ -401,18 +411,13 @@
         display: none;
       }
 
-      .brand-name {
-        font-size: 13px;
-      }
-
-      .brand-logo {
-        width: 36px;
-        height: 36px;
-      }
-
       .hero {
         min-height: 570px;
         padding: 80px 6%;
+      }
+
+      .hero-logo {
+        width: min(290px, 85%);
       }
 
       h1 {
@@ -443,7 +448,7 @@
 
     @media (max-width: 390px) {
       nav {
-        gap: 9px;
+        gap: 10px;
       }
 
       nav a {
@@ -458,10 +463,13 @@
   <div class="background-glow"></div>
 
   <!-- HEADER -->
+
   <header>
     <a href="#home" class="brand">
-      <div class="brand-logo">LF</div>
-      <div class="brand-name">LIQUID FLOW <span>PNL</span></div>
+      <img
+        class="brand-image"
+        src="liquid-flow-logo.png"
+        alt="Liquid Flow PnL Logo">
     </a>
 
     <nav>
@@ -475,13 +483,21 @@
   </header>
 
   <!-- HERO -->
+
   <main>
+
     <section class="hero" id="home">
+
       <div class="hero-content">
 
-        <div class="hero-emblem">LF</div>
+        <img
+          class="hero-logo"
+          src="liquid-flow-logo.png"
+          alt="Liquid Flow PnL">
 
-        <div class="eyebrow">TRADING PERFORMANCE JOURNAL</div>
+        <div class="eyebrow">
+          TRADING PERFORMANCE JOURNAL
+        </div>
 
         <h1>
           Trade With <span>Purpose.</span><br>
@@ -495,6 +511,7 @@
         </p>
 
         <div class="hero-actions">
+
           <a
             class="button button-primary"
             href="https://github.com/CatrutoFx/LIQUID-FLOW-PNL/releases/latest/download/Liquid.Flow.PnL.apk">
@@ -504,6 +521,7 @@
           <a class="button button-secondary" href="#features">
             EXPLORE FEATURES
           </a>
+
         </div>
 
         <div class="tagline">
@@ -514,12 +532,15 @@
     </section>
 
     <!-- FEATURES -->
+
     <section class="content-section" id="features">
 
       <div class="section-heading">
         <div class="eyebrow">BUILT FOR TRADERS</div>
         <h2>Everything In One Place</h2>
-        <p>Tools to help you understand and track your trading performance.</p>
+        <p>
+          Tools to help you understand and track your trading performance.
+        </p>
       </div>
 
       <div class="features">
@@ -527,41 +548,55 @@
         <div class="feature-card">
           <div class="feature-icon">↗</div>
           <h3>Trading P&L Tracking</h3>
-          <p>Record profits and losses to understand your trading results.</p>
+          <p>
+            Record profits and losses to understand your trading results.
+          </p>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">▤</div>
           <h3>Trade Journal</h3>
-          <p>Keep your trading activity organised with structured records.</p>
+          <p>
+            Keep your trading activity organised with structured records.
+          </p>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">◈</div>
           <h3>Performance Analytics</h3>
-          <p>Review your trading performance and identify patterns.</p>
+          <p>
+            Review your trading performance and identify patterns.
+          </p>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">◷</div>
           <h3>Trading History</h3>
-          <p>Keep track of previous trades and review your progress.</p>
+          <p>
+            Keep track of previous trades and review your progress.
+          </p>
         </div>
 
       </div>
     </section>
 
     <!-- RELEASE -->
+
     <section class="content-section" id="updates">
 
       <div class="section-heading">
         <div class="eyebrow">LATEST VERSION</div>
         <h2>App Release</h2>
-        <p>Get the latest available version of Liquid Flow PnL.</p>
+        <p>
+          Get the latest available version of Liquid Flow PnL.
+        </p>
       </div>
 
       <div class="release-card">
-        <div class="release-version">LATEST RELEASE · V1.0</div>
+
+        <div class="release-version">
+          LATEST RELEASE · V1.0
+        </div>
 
         <h3>Liquid Flow PnL v1.0</h3>
 
@@ -576,11 +611,12 @@
           href="https://github.com/CatrutoFx/LIQUID-FLOW-PNL/releases/latest/download/Liquid.Flow.PnL.apk">
           DOWNLOAD VERSION 1.0 ↓
         </a>
-      </div>
 
+      </div>
     </section>
 
     <!-- ABOUT DEVELOPER -->
+
     <section class="content-section" id="about">
 
       <div class="section-heading">
@@ -590,11 +626,16 @@
 
       <div class="about-card">
 
-        <div class="hero-emblem">CF</div>
+        <img
+          class="about-logo"
+          src="liquid-flow-logo.png"
+          alt="Liquid Flow PnL Logo">
 
         <h3>CatrutoFx</h3>
 
-        <p class="about-role">FX TRADER · FOUNDER & DEVELOPER</p>
+        <p class="about-role">
+          FX TRADER · FOUNDER & DEVELOPER
+        </p>
 
         <p>
           Liquid Flow PnL is an independent project created by
@@ -622,18 +663,26 @@
   </main>
 
   <!-- FOOTER -->
+
   <footer>
-    <div class="footer-brand">
-      LIQUID FLOW <span>PNL</span>
-    </div>
+
+    <img
+      class="footer-logo"
+      src="liquid-flow-logo.png"
+      alt="Liquid Flow PnL">
 
     <div class="footer-credit">
       BUILT BY CATRUTOFX
     </div>
 
-    <p>TRADE WITH DISCIPLINE · GROW WITH CONSISTENCY</p>
+    <p>
+      TRADE WITH DISCIPLINE · GROW WITH CONSISTENCY
+    </p>
 
-    <p>© 2026 CatrutoFx. All rights reserved.</p>
+    <p>
+      © 2026 CatrutoFx. All rights reserved.
+    </p>
+
   </footer>
 
 </body>
