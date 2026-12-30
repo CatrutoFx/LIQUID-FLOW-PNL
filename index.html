@@ -7,10 +7,9 @@
   <meta name="theme-color" content="#080909">
 
   <title>Liquid Flow PnL | Trading Performance Journal</title>
-
   <meta name="description" content="Liquid Flow PnL is a trading journal built to help traders track performance, manage trades and improve consistency.">
 
-  <link rel="icon" type="image/png" href="liquid-flow-logo.png">
+  <link rel="icon" type="image/png" href="/liquid-flow-logo.png?v=2">
 
   <style>
     :root {
@@ -58,6 +57,43 @@
         radial-gradient(circle at 85% 55%, rgba(24,201,130,.06), transparent 35%);
     }
 
+    /* LOGO */
+
+    .brand-image,
+    .hero-logo,
+    .about-logo,
+    .footer-logo {
+      object-fit: contain;
+      display: block;
+      background: transparent;
+    }
+
+    .brand-image {
+      width: 190px;
+      height: 48px;
+      object-position: left center;
+    }
+
+    .hero-logo {
+      width: min(360px, 85%);
+      height: 130px;
+      margin: 0 auto 35px;
+      filter: drop-shadow(0 0 22px rgba(24,201,130,.12));
+    }
+
+    .about-logo {
+      width: min(250px, 75%);
+      height: 90px;
+      margin: 0 auto 20px;
+    }
+
+    .footer-logo {
+      width: 190px;
+      height: 55px;
+      max-width: 80%;
+      margin: 0 auto 12px;
+    }
+
     /* HEADER */
 
     header {
@@ -77,14 +113,6 @@
     .brand {
       display: flex;
       align-items: center;
-    }
-
-    .brand-image {
-      width: 190px;
-      height: 48px;
-      object-fit: contain;
-      object-position: left center;
-      display: block;
     }
 
     nav {
@@ -125,16 +153,6 @@
 
     .hero-content {
       max-width: 850px;
-    }
-
-    .hero-logo {
-      width: min(360px, 85%);
-      height: auto;
-      max-height: 130px;
-      object-fit: contain;
-      margin: 0 auto 35px;
-      display: block;
-      filter: drop-shadow(0 0 22px rgba(24,201,130,.12));
     }
 
     .eyebrow {
@@ -329,15 +347,6 @@
       margin-bottom: 22px;
     }
 
-    .about-logo {
-      width: min(250px, 75%);
-      height: auto;
-      max-height: 90px;
-      object-fit: contain;
-      margin: 0 auto 20px;
-      display: block;
-    }
-
     .instagram-link {
       display: inline-block;
       margin-top: 25px;
@@ -354,15 +363,6 @@
       padding: 35px 7%;
       border-top: 1px solid rgba(255,255,255,.07);
       text-align: center;
-    }
-
-    .footer-logo {
-      width: 190px;
-      max-width: 80%;
-      height: auto;
-      max-height: 55px;
-      object-fit: contain;
-      margin: 0 auto 12px;
     }
 
     .footer-credit {
@@ -468,8 +468,9 @@
     <a href="#home" class="brand">
       <img
         class="brand-image"
-        src="liquid-flow-logo.png"
-        alt="Liquid Flow PnL Logo">
+        src="/liquid-flow-logo.png?v=2"
+        alt="Liquid Flow PnL Logo"
+        onerror="this.style.display='none'; this.parentElement.insertAdjacentHTML('beforeend','<span>Liquid Flow PnL</span>')">
     </a>
 
     <nav>
@@ -482,22 +483,20 @@
     <div class="version-badge">VERSION 1.0</div>
   </header>
 
-  <!-- HERO -->
-
   <main>
 
-    <section class="hero" id="home">
+    <!-- HERO -->
 
+    <section class="hero" id="home">
       <div class="hero-content">
 
         <img
           class="hero-logo"
-          src="liquid-flow-logo.png"
-          alt="Liquid Flow PnL">
+          src="/liquid-flow-logo.png?v=2"
+          alt="Liquid Flow PnL"
+          onerror="this.style.display='none'">
 
-        <div class="eyebrow">
-          TRADING PERFORMANCE JOURNAL
-        </div>
+        <div class="eyebrow">TRADING PERFORMANCE JOURNAL</div>
 
         <h1>
           Trade With <span>Purpose.</span><br>
@@ -511,7 +510,6 @@
         </p>
 
         <div class="hero-actions">
-
           <a
             class="button button-primary"
             href="https://github.com/CatrutoFx/LIQUID-FLOW-PNL/releases/latest/download/Liquid.Flow.PnL.apk">
@@ -521,12 +519,9 @@
           <a class="button button-secondary" href="#features">
             EXPLORE FEATURES
           </a>
-
         </div>
 
-        <div class="tagline">
-          PLAN · TRADE · GROW
-        </div>
+        <div class="tagline">PLAN · TRADE · GROW</div>
 
       </div>
     </section>
@@ -548,33 +543,25 @@
         <div class="feature-card">
           <div class="feature-icon">↗</div>
           <h3>Trading P&L Tracking</h3>
-          <p>
-            Record profits and losses to understand your trading results.
-          </p>
+          <p>Record profits and losses to understand your trading results.</p>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">▤</div>
           <h3>Trade Journal</h3>
-          <p>
-            Keep your trading activity organised with structured records.
-          </p>
+          <p>Keep your trading activity organised with structured records.</p>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">◈</div>
           <h3>Performance Analytics</h3>
-          <p>
-            Review your trading performance and identify patterns.
-          </p>
+          <p>Review your trading performance and identify patterns.</p>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">◷</div>
           <h3>Trading History</h3>
-          <p>
-            Keep track of previous trades and review your progress.
-          </p>
+          <p>Keep track of previous trades and review your progress.</p>
         </div>
 
       </div>
@@ -587,16 +574,12 @@
       <div class="section-heading">
         <div class="eyebrow">LATEST VERSION</div>
         <h2>App Release</h2>
-        <p>
-          Get the latest available version of Liquid Flow PnL.
-        </p>
+        <p>Get the latest available version of Liquid Flow PnL.</p>
       </div>
 
       <div class="release-card">
 
-        <div class="release-version">
-          LATEST RELEASE · V1.0
-        </div>
+        <div class="release-version">LATEST RELEASE · V1.0</div>
 
         <h3>Liquid Flow PnL v1.0</h3>
 
@@ -628,13 +611,14 @@
 
         <img
           class="about-logo"
-          src="liquid-flow-logo.png"
-          alt="Liquid Flow PnL Logo">
+          src="/liquid-flow-logo.png?v=2"
+          alt="Liquid Flow PnL Logo"
+          onerror="this.style.display='none'">
 
         <h3>CatrutoFx</h3>
 
         <p class="about-role">
-          FX TRADER · FOUNDER & DEVELOPER
+          FX TRADER · FOUNDER &amp; DEVELOPER
         </p>
 
         <p>
@@ -668,20 +652,15 @@
 
     <img
       class="footer-logo"
-      src="liquid-flow-logo.png"
-      alt="Liquid Flow PnL">
+      src="/liquid-flow-logo.png?v=2"
+      alt="Liquid Flow PnL"
+      onerror="this.style.display='none'">
 
-    <div class="footer-credit">
-      BUILT BY CATRUTOFX
-    </div>
+    <div class="footer-credit">BUILT BY CATRUTOFX</div>
 
-    <p>
-      TRADE WITH DISCIPLINE · GROW WITH CONSISTENCY
-    </p>
+    <p>TRADE WITH DISCIPLINE · GROW WITH CONSISTENCY</p>
 
-    <p>
-      © 2026 CatrutoFx. All rights reserved.
-    </p>
+    <p>© 2026 CatrutoFx. All rights reserved.</p>
 
   </footer>
 
